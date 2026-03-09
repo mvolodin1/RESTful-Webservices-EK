@@ -37,10 +37,22 @@
              </widget>
             </item>
             <item>
-             <widget class="QSpinBox" name="spinBox">
-              <property name="maximum">
-               <number>12</number>
-              </property>
+             <widget class="QComboBox" name="comboBox">
+              <item>
+               <property name="text">
+                <string>bus</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>ubahn</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>bim</string>
+               </property>
+              </item>
              </widget>
             </item>
             <item>
@@ -51,22 +63,13 @@
              </widget>
             </item>
             <item>
-             <widget class="QComboBox" name="comboBox">
-              <item>
-               <property name="text">
-                <string>Bus</string>
-               </property>
-              </item>
-              <item>
-               <property name="text">
-                <string>Ubahn</string>
-               </property>
-              </item>
-              <item>
-               <property name="text">
-                <string>Bim</string>
-               </property>
-              </item>
+             <widget class="QSpinBox" name="spinBox">
+              <property name="minimum">
+               <number>1</number>
+              </property>
+              <property name="maximum">
+               <number>12</number>
+              </property>
              </widget>
             </item>
             <item>
@@ -183,17 +186,22 @@
                <widget class="QComboBox" name="comboBox_3">
                 <item>
                  <property name="text">
-                  <string>post</string>
+                  <string>POST</string>
                  </property>
                 </item>
                 <item>
                  <property name="text">
-                  <string>put</string>
+                  <string>PUT</string>
                  </property>
                 </item>
                 <item>
                  <property name="text">
-                  <string>delete</string>
+                  <string>DELETE</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>PATCH</string>
                  </property>
                 </item>
                </widget>
